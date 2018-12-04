@@ -72,7 +72,7 @@
 
 ## MPI
 
-- Issued
+- GitHub issues
   + 16-bit floating-point support for C/C++
     * https://github.com/mpi-forum/mpi-issues/issues/65
   + define language-agnostic, IEEE types|
