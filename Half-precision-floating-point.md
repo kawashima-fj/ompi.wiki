@@ -72,16 +72,18 @@
 
 ## MPI
 
-- 16-bit floating-point support for C/C++
-  + https://github.com/mpi-forum/mpi-issues/issues/65
-- define language-agnostic, IEEE types|
-  + https://github.com/mpi-forum/mpi-issues/issues/66
-- Data type naming rule
-  + https://github.com/mpi-forum/mpi-issues/issues/74
-- pt2pt wg FP16 MPI Forum Meeting Dec 4 - Dec 7, 2017, San Jose
-  + https://github.com/mpi-forum/mpi-forum.github.io/blob/master/slides/2017/12/FP16-201712-AH-rev4.pdf
-- MPI Forum virtual meeting FP16 Jan 31, 2018
-  + https://github.com/mpi-forum/mpi-issues/files/1672779/FP16-20180131-AH-rev1.pdf
+- Issued
+  + 16-bit floating-point support for C/C++
+    * https://github.com/mpi-forum/mpi-issues/issues/65
+  + define language-agnostic, IEEE types|
+    * https://github.com/mpi-forum/mpi-issues/issues/66
+  + Data type naming rule
+    * https://github.com/mpi-forum/mpi-issues/issues/74
+- Slides
+  + pt2pt wg FP16 MPI Forum Meeting Dec 4 - Dec 7, 2017, San Jose
+    * https://github.com/mpi-forum/mpi-forum.github.io/blob/master/slides/2017/12/FP16-201712-AH-rev4.pdf
+  + MPI Forum virtual meeting FP16 Jan 31, 2018
+    * https://github.com/mpi-forum/mpi-issues/files/1672779/FP16-20180131-AH-rev1.pdf
 
 # Emulators
 
