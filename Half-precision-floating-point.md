@@ -120,4 +120,4 @@
 
 - GitHub issue and PR for `MPIX_C_FLOAT16`
   + https://github.com/pmodels/mpich/issues/3389
-  + https://github.com/pmodels/mpich/pull/3401
+  + https://github.com/pmodels/mpich/pull/3455
