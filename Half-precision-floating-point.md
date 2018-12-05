@@ -7,7 +7,7 @@
   + ISO/IEC JTC 1/SC 22 WG 14 (C WG)
     * http://www.open-std.org/JTC1/SC22/WG14/
 - C++
-  + ISO/IEC JTC 1/SC 22 WG 21 (C++ WG
+  + ISO/IEC JTC 1/SC 22 WG 21 (C++ WG)
     * http://www.open-std.org/JTC1/SC22/WG21/
 - Fortran
   + ISO/IEC JTC 1/SC 22 WG 5 (FORTRAN WG)
