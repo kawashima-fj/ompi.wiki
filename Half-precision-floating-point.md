@@ -112,11 +112,11 @@
 
 ## Open MPI
 
-- GtiHub issue of `MPI_REAL4` and `MPI_COMPLEX4`
+- GtiHub issue of `MPI_REAL2` and `MPI_COMPLEX4`
   + https://github.com/open-mpi/ompi/issues/2653
 
-- Prototype implemenataion of `MPI_SHORT_FLOAT`, `MPI_C_SHORT_FLOAT_COMPLEX`, and `MPI_CXX_SHORT_FLOAT_COMPLEX`
-  + https://github.com/kawashima-fj/ompi/tree/pr/fp16
+- GitHub PR for `MPI_REAL2`, `MPI_COMPLEX4`, `MPI_SHORT_FLOAT`, `MPI_C_SHORT_FLOAT_COMPLEX`, and `MPI_CXX_SHORT_FLOAT_COMPLEX`
+  + https://github.com/open-mpi/ompi/pull/6205
 
 ## MPICH
 
