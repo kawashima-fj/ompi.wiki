@@ -115,7 +115,7 @@
 - GtiHub issue of `MPI_REAL2` and `MPI_COMPLEX4`
   + https://github.com/open-mpi/ompi/issues/2653
 
-- GitHub PR for `MPI_REAL2`, `MPI_COMPLEX4`, `MPI_SHORT_FLOAT`, `MPI_C_SHORT_FLOAT_COMPLEX`, and `MPI_CXX_SHORT_FLOAT_COMPLEX`
+- GitHub PR for `MPI_REAL2`, `MPI_COMPLEX4`, `MPIX_SHORT_FLOAT`, `MPIX_C_SHORT_FLOAT_COMPLEX`, `MPIX_CXX_SHORT_FLOAT_COMPLEX`, and `MPIX_C_FLOAT16`
   + https://github.com/open-mpi/ompi/pull/6205
 
 ## MPICH
