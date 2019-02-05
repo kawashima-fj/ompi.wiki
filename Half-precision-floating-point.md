@@ -69,6 +69,10 @@
   + `std::float16_t`, `std::float32_t`, `std::float64_t`
     * IEEE 754-2008 -compliant types
     * Bit length is specified
+- ISO/IEC JTC 1/SC 22/WG 21 P1467R0: Extended floating-point types
+  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1467r0.html
+- ISO/IEC JTC 1/SC 22/WG 21 P1468R0: Fixed-layout floating-point type aliases
+  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1468r0.html
 
 ## MPI
 
