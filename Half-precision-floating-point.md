@@ -110,7 +110,7 @@
 
 ## LLVM
 
-- `_Float16` is supported in C and C++ for all platforms from Clang 6 to Clang 8, and only for ARM and SPIR from Clang 9;
+- `_Float16` is supported in C and C++ for all platforms Clang 6 and Clang 7, and only for ARM and SPIR from Clang 8;
   `__fp16` is supported in C and C++ for all platforms starting from Clang 6
   + https://clang.llvm.org/docs/LanguageExtensions.html (latest version)
   + http://releases.llvm.org/6.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (clang 6.0.0)
