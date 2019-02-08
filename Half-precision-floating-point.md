@@ -26,6 +26,8 @@
 - ISO/IEC/IEEE 60559:2011
   + http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=57469
   + Same as IEEE 754-2008
+- bfloat16
+- ARM alternative half-precision format
 
 ## C
 
@@ -108,7 +110,8 @@
 
 ## LLVM
 
-- `_Float16` and `__fp16` are supported in C and C++ for all(?) platforms starting from clang 6
+- `_Float16` is supported in C and C++ for all platforms from Clang 6 to Clang 8, and only for ARM and SPIR from Clang 9;
+  `__fp16` is supported in C and C++ for all platforms starting from Clang 6
   + https://clang.llvm.org/docs/LanguageExtensions.html (latest version)
   + http://releases.llvm.org/6.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (clang 6.0.0)
 
