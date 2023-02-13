@@ -5,10 +5,10 @@
   + ISO/IEC/IEEE JTC 1/SC 25
 - C
   + ISO/IEC JTC 1/SC 22 WG 14 (C WG)
-    * http://www.open-std.org/JTC1/SC22/WG14/
+    * https://www.open-std.org/JTC1/SC22/WG14/
 - C++
   + ISO/IEC JTC 1/SC 22 WG 21 (C++ WG)
-    * http://www.open-std.org/JTC1/SC22/WG21/
+    * https://www.open-std.org/JTC1/SC22/WG21/
 - Fortran
   + ISO/IEC JTC 1/SC 22 WG 5 (FORTRAN WG)
     * https://wg5-fortran.org/
@@ -20,50 +20,52 @@
 
 ## Format
 
-- IEEE 754-2008 - IEEE Standard for Floating-Point Arithmetic (2008-08-29)
-  + http://ieeexplore.ieee.org/servlet/opac?punumber=4610933
+- IEEE 754-2019 - IEEE Standard for Floating-Point Arithmetic
+  + https://ieeexplore.ieee.org/document/8766229 (2019-07-22)
   + `binary16` is defined as a format
-- ISO/IEC/IEEE 60559:2011
-  + http://www.iso.org/iso/iso_catalogue/catalogue_tc/catalogue_detail.htm?csnumber=57469
-  + Same as IEEE 754-2008
+- ISO/IEC 60559:2020 Information technology - Microprocessor Systems - Floating-Point arithmetic
+  + https://www.iso.org/standard/80985.html (2020-05)
+  + Same as IEEE 754-2019
 - bfloat16
 - ARM alternative half-precision format
 
 ## C
 
 - ISO/IEC JTC 1/SC 22/WG 14 N1945 (ISO/IEC TS 18661-3:2015): Information technology - Programming languages, their environments, and system software interfaces - Floating-point extensions for C -
-  + http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=65615 (2015-10)
-  + http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1945.pdf (2015-06-10)
+  + https://www.iso.org/standard/65615.html (2015-10)
+  + https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1945.pdf (2015-06-10)
   + ISO/IEC TS (technical specification) which adds IEEE 754-2008 support to C
   + `_Float16` and `_Float16 _Complex` are defined as types for IEEE 754-2008 `binary16`
-  + Extension of ISO/IEC 9899:2011
+  + Extension of ISO/IEC 9899:2011 (C11)
   + Not included in ISO/IEC 9899:2017 (C18)
-
 - ISO/IEC JTC 1/SC 22/WG 14 N2016: Adding Fundamental Type for Short Float
-  + http://www.open-std.org/jtc1/sc22/wg14/www/docs/n2016.pdf (2016-02-14)
+  + https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2016.pdf (2016-02-14)
   + Same as ISO/IEC JTC 1/SC 22/WG 21 P0192R1 of C++
+- ISO/IEC JTC 1/SC 22/WG 14 N2487: short float
+  + https://www.open-std.org/JTC1/SC22/WG14/www/docs/n2487.htm (2020-02-20)
+  + Follow-up on N2016
 
 ## C++
 
 - C++ Standards Committee Papers
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/
-
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/
 - ISO/IEC JTC 1/SC 22/WG 21 P0192R0: Adding Fundamental Type for Short Float
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0192r0.pdf (2015-11-11)
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0192r0.pdf (2015-11-11)
   + `short float` is proposed for C and C++ as new float type, shorter than 32 bit
   + No description about complex types
 - ISO/IEC JTC 1/SC 22/WG 21 P0192R1: Adding Fundamental Type for Short Float
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0192r1.pdf (2016-02-14)
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0192r1.pdf (2016-02-14)
   + Improved version of P0192R0
   + Same as ISO/IEC JTC 1/SC 22/WG 14 N2016 of C
 - ISO/IEC JTC 1/SC 22/WG 21 P0303R0: Extensions to C++ for Short Float Type
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0303r0.pdf (2017-10-15)
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/p0303r0.pdf (2017-10-15)
   + Based on P0192R1
   + Modification points against current C++ working draft are shown
   + `std::complex<short float>` is added for a C++ complex type
 - ISO/IEC JTC 1/SC 22/WG 21 P0192R4: `short float` and fixed-size floating point types
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0192r4.html (2018-10-08)
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0192r4.html (2018-10-08)
   + Improved version of P0192R1
+  + Rejected in November 2018
   + `short float`
     * Same as or shorter than `float`
     * Bit length is not specified
@@ -71,10 +73,15 @@
   + `std::float16_t`, `std::float32_t`, `std::float64_t`
     * IEEE 754-2008 -compliant types
     * Bit length is specified
-- ISO/IEC JTC 1/SC 22/WG 21 P1467R0: Extended floating-point types
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1467r0.html (2019-01-21)
+- ISO/IEC JTC 1/SC 22/WG 21 P1467R9: Extended floating-point types and standard names
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p1467r9.html (2022-04-22)
+  + `std::float16_t`, `std::float32_t`, `std::float64_t`, `std::float128_t`
+    * IEEE 754-2008 -compliant types
+    * Bit length is specified
+  + `std::bfloat16_t`
 - ISO/IEC JTC 1/SC 22/WG 21 P1468R0: Fixed-layout floating-point type aliases
-  + http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1468r0.html (2019-01-21)
+  + https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2020/p1468r3.html (2020-01-10)
+  + Merged into P1467R4 (and newer)
 
 ## MPI
 
@@ -102,18 +109,38 @@
 
 ## GCC
 
-- `_Float16` and `__fp16` are supported in C and C++ for ARM starting from GCC 7
+- `_Float16` and `__fp16` are supported in C and C++ for several platforms
+  + ARM: GCC 7 and newer
+  + AArch64: GCC 7 and newer
+  + x86: GCC 12 and newer
+- Documents:
   + https://gcc.gnu.org/onlinedocs/gcc/Floating-Types.html (latest version)
   + https://gcc.gnu.org/onlinedocs/gcc/Half-Precision.html (latest version)
   + https://gcc.gnu.org/onlinedocs/gcc-7.1.0/gcc/Floating-Types.html (GCC 7.1.0)
   + https://gcc.gnu.org/onlinedocs/gcc-7.1.0/gcc/Half-Precision.html (GCC 7.1.0)
+  + https://gcc.gnu.org/onlinedocs/gcc-12.1.0/gcc/Floating-Types.html (GCC 12.1.0)
+  + https://gcc.gnu.org/onlinedocs/gcc-12.1.0/gcc/Half-Precision.html (GCC 12.1.0)
 
-## LLVM
+## Clang/Flang/LLVM
 
-- `_Float16` is supported in C and C++ for all platforms in Clang 6 and 7, and only for ARM and SPIR from Clang 8;
-  `__fp16` is supported in C and C++ for all platforms starting from Clang 6
+- `_Float16` is supported in C and C++  for several platforms
+  + 32-bit Arm: Clang 6 and newer
+  + 64-bit Arm (AArch64): Clang 6 and newer
+  + SPIR: Clang 6 and newer
+  + AMDGPU: Clang 13 and newer
+  + X86: Clang 14 and newer
+  + Other platforms: Clang 6 and 7 (dropped in Clang 8 to wait ABI standardization)
+- `__fp16` is supported in C and C++ for all platforms starting from Clang 6
+- `__bf16` is supported in C and C++ for several platforms
+  + 32-bit ARM: Clang 13 and newer
+  + 64-bit ARM (AArch64): Clang 13 and newer
+  + X86: Clang 14 and newer
+- `real(kind=2)` is supported in Fortran (detail is unexamined)
+- Documents:
   + https://clang.llvm.org/docs/LanguageExtensions.html (latest version)
-  + http://releases.llvm.org/6.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (clang 6.0.0)
+  + http://releases.llvm.org/6.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (Clang 6.0.0)
+  + http://releases.llvm.org/8.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (Clang 8.0.0)
+  + http://releases.llvm.org/13.0.0/tools/clang/docs/LanguageExtensions.html#half-precision-floating-point (Clang 13.0.0)
 
 # MPI Libraries
 
